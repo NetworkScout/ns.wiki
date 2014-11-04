@@ -7,9 +7,10 @@ Welcome to the Network Scout wiki!
 [Guide is up!](https://drive.google.com/file/d/0BxsDBuqZguxrUVNBN0pEUmdsSzA/view?usp=sharing)
 
 ## Images
-[Client ISO](https://github.com/NetworkScout/ns/wiki/Home)
+Images are coming soon! 
+[Client ISO (zip)](https://github.com/NetworkScout/ns/wiki/Home)
 ***
-[Server ISO](https://github.com/NetworkScout/ns/wiki/Home)
+[Server ISO (zip)](https://github.com/NetworkScout/ns/wiki/Home)
 
 ## Contact Us @
 projectnetworkscout[at]gmail.com

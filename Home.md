@@ -1,19 +1,21 @@
-Welcome to the Network Scout wiki!
+Welcome to the Network Scout wiki!   
 
+
+Have an issue? Check out the [issues page](https://github.com/NetworkScout/ns/wiki/Issues) to see if the issue was reported. If not, email us at projectnetworkscout[at]gmail.com!
 ***
 
 ## Parts List
-[Parts List is Here!](https://docs.google.com/spreadsheets/d/1-3bz0KjEYrTVXF09nYMR6z4__QeHVPAs2ngT9Tsah7M/edit?usp=sharing)
+[LIST OF ALL THE PARTS HERE](https://docs.google.com/spreadsheets/d/1-3bz0KjEYrTVXF09nYMR6z4__QeHVPAs2ngT9Tsah7M/edit?usp=sharing)
 
 ***
 
 ## Network Scout Guide
-[Guide is up!](https://drive.google.com/file/d/0BxsDBuqZguxrUVNBN0pEUmdsSzA/view?usp=sharing)
+[GUIDE THROUGH THE MYTHICAL SCOUT HERE](https://drive.google.com/file/d/0BxsDBuqZguxrUVNBN0pEUmdsSzA/view?usp=sharing)
 
 ***
 
 ## Images
-Download and install images!    
+Download and install all the images!    
 [Client ISO (zip)](https://drive.google.com/file/d/0BxsDBuqZguxrRS1Lc1RueTc1bE0/view?usp=sharing)   
 [Server ISO (zip)](https://drive.google.com/file/d/0BxsDBuqZguxraWRrX2FQVlJEMFE/view?usp=sharing)
 

@@ -11,6 +11,7 @@ Have an issue? Check out the [issues page](https://github.com/NetworkScout/ns/wi
 
 ## Network Scout Guide
 [GUIDE THROUGH THE MYTHICAL SCOUT HERE](https://drive.google.com/file/d/0BxsDBuqZguxrUVNBN0pEUmdsSzA/view?usp=sharing)
+[This is the LCD guide from Adafruit (do not use software instructions)](https://learn.adafruit.com/drive-a-16x2-lcd-directly-with-a-raspberry-pi?view=all)
 
 ***
 

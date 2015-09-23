@@ -22,9 +22,13 @@ Download and install all the images!
 
 
 LINUX/OSX Instructions
+
 -IN TERMINAL: Use diskutil list to show all the mounted disks. Make note of the SD card's number (/dev/disk# <---).
+
 -diskutil unmountDisk /dev/disk#
+
 -sudo dd if=(PATH TO ZIP FILE) of=/dev/disk#
+
 -Wait!
 
 And that is it!

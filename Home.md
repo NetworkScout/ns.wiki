@@ -20,6 +20,14 @@ Download and install all the images!
 [Client ISO (zip)](https://drive.google.com/file/d/0BxsDBuqZguxrSWwwWjdtOS1VcTA/view?usp=sharing)   
 [Server ISO (zip)](https://drive.google.com/file/d/0BxsDBuqZguxraWRrX2FQVlJEMFE/view?usp=sharing)
 
+
+LINUX/OSX Instructions
+-IN TERMINAL: Use diskutil list to show all the mounted disks. Make note of the SD card's number (/dev/disk# <---).
+-diskutil unmountDisk /dev/disk#
+-sudo dd if=(PATH TO ZIP FILE) of=/dev/disk#
+-Wait!
+
+And that is it!
 ***
 
 ## Contact Us @
